@@ -66,3 +66,5 @@ incomplete. The cooking page says so. Most recipes have no clear cuisine and are
 ## Use of AI
 
 We used AI (Claude by Anthropic) throughout the project as a sparring partner and to review our code. Where code was written by AI alone, it is marked separately in the code.
+
+The sample data in `wg.sqlite` (expenses, chores, food preferences and ratings) was entered through the app's interface with the help of an AI assistant (Claude by Anthropic).
